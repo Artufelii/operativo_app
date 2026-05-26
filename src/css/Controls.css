@@ -1,0 +1,14 @@
+.controles {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 5px 0;
+  font-size: 14px;
+  padding: 0px 10px;
+}
+
+.controles span {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}

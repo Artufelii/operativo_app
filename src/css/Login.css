@@ -1,0 +1,28 @@
+.login-container {
+  background: linear-gradient(45deg, blue, red, yellow);
+}
+
+.login {
+  margin: 0 auto;
+  width: 500px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.login input {
+  margin: 10px 0;
+}
+
+.close-login {
+  font-size: 10px;
+}
+
+/* .login button:disabled {
+  background-color: #aaa;
+  border-color: #aaa;
+  color: #000;
+  cursor: not-allowed;
+} */

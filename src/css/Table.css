@@ -1,0 +1,69 @@
+.table-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.table {
+  font-family: Arial, Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  min-width: 98%;
+  max-width: 1200px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.table td,
+.table th {
+  border: 1px solid #fff;
+  text-align: left;
+  padding: 8px;
+}
+
+.tr {
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #000;
+}
+
+.tr_head {
+  background-color: #ff0000;
+  text-align: center;
+}
+
+.estatus {
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: gray;
+}
+
+.amarillo {
+  background-color: yellow;
+}
+
+.rojo {
+  background-color: red;
+}
+
+.verde {
+  background-color: green;
+}
+
+.azul {
+  background-color: #55B4B0;
+}
+
+.svg {
+  font-size: 10px;
+}
+
+.background-container {
+  background-image: url('../assets/Gotita.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
