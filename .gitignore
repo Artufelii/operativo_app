@@ -31,3 +31,6 @@ dist-ssr
 # Local screenshots that contain personal data (never publish)
 screens/pantalla_principal.jpeg
 screens/Reportes_presente.jpeg
+
+# Rust build artifacts at the repo root
+/target/
